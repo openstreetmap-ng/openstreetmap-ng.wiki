@@ -4,6 +4,7 @@ You can learn more about the cash bounties by reading the [Contributor Incentive
 
 **Total balance is $125**
 
+- [ ] 2024-06-28 — [tomekrzymyszkiewicz](https://github.com/tomekrzymyszkiewicz) assigned $5 for [#63](https://github.com/Zaczero/openstreetmap-ng/issues/63)
 - [ ] 2024-06-28 — [docentYT](https://github.com/docentYT) assigned $10 for [#63](https://github.com/Zaczero/openstreetmap-ng/issues/63)
 - [ ] 2024-06-28 — [docentYT](https://github.com/docentYT) assigned $5 for [#67](https://github.com/Zaczero/openstreetmap-ng/issues/67)
 - [ ] 2024-06-22 — [docentYT](https://github.com/docentYT) assigned $20 for [#5](https://github.com/Zaczero/openstreetmap-ng/issues/5)
