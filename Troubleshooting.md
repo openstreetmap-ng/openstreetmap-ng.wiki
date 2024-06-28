@@ -25,7 +25,7 @@ How-to: [Starting the Services](https://github.com/Zaczero/openstreetmap-ng/wiki
 There might be a compilation error in the JavaScript code.
 Check the `data/supervisor/watch-js.log` file or run the `dev-logs-watch-js` command for details.
 
-## VSCode on Windows (WSL): pre-commit not found
+## VSCode on Windows (WSL): no such file or directory, pre-commit not found
 
 This error occurs when VSCode runs in the Windows space instead of the WSL space.
 
