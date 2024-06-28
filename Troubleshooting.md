@@ -25,6 +25,22 @@ How-to: [Starting the Services](https://github.com/Zaczero/openstreetmap-ng/wiki
 There might be a compilation error in the JavaScript code.
 Check the `data/supervisor/watch-js.log` file or run the `dev-logs-watch-js` command for details.
 
+## VSCode on Windows (WSL): pre-commit not found
+
+This error occurs when VSCode runs in the Windows space instead of the WSL space.
+
+To resolve this issue, you will first need to install the [WSL extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-wsl). Then, reopen the editor using the `code .` command in the WSL terminal. To make commits, you will need to [configure Git](https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup) and [set up the Git credential helper](https://code.visualstudio.com/docs/remote/troubleshooting#_sharing-git-credentials-between-windows-and-wsl).
+
+```sh
+# in Windows:
+git config --global credential.helper wincred
+
+# in WSL:
+git config --global user.name "John Doe"
+git config --global user.email johndoe@example.com
+git config --global credential.helper "/mnt/c/Program\ Files/Git/mingw64/bin/git-credential-manager-core.exe"
+```
+
 ## Other problems
 
 If you're still having trouble, check the log files in the `data/supervisor` folder for clues about what might be going wrong.
