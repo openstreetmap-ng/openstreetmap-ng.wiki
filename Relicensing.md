@@ -22,7 +22,9 @@ Due to licensing incompatibilities, code previously licensed under GPL-2.0 canno
 
 1. Several contributors have generously agreed to dual-license their work under both GPL-2.0 and AGPL-3.0. This means their work can be incorporated directly into the new codebase.
 
-2. Contributors can also observe the behavior of public OpenStreetMap websites. By studying the features and functionality of these sites, contributors can reimplement similar or the same features within the AGPL-3.0 framework, thus avoiding any licensing conflicts.
+2. Contributors can observe the behavior of public OpenStreetMap websites. By studying the features and functionality of these sites, contributors can reimplement similar or the same features within the AGPL-3.0 framework, thus avoiding any licensing conflicts.
+
+3. Contributors can read translation files to understand the contents of the pages. These translation files, stored under `config/locale/download`, often preserve a lot of the hierarchical structure.
 
 ### Dual-Licensing Agreements
 
