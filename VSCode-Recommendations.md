@@ -22,6 +22,12 @@ You can easily toggle this feature on and off using the control at the bottom of
 
 ![image](https://github.com/Zaczero/openstreetmap-ng/assets/10835147/2321c686-be82-40c3-960d-bcf5447aa641)
 
+# Mypy Type Checker
+
+![image](https://github.com/Zaczero/openstreetmap-ng/assets/10835147/7bdd181d-261d-4d0a-a0c6-b5beca3ffd5f)
+
+By installing this [mypy](https://mypy-lang.org) integration, you will receive instant feedback on mypy issues whenever you edit a file. This is a convenience feature compared to manually executing the mypy command.
+
 ## Nix IDE
 
 ![image](https://github.com/Zaczero/openstreetmap-ng/assets/10835147/47d25b5d-6f95-4cc4-826b-392af3a0aed4)
