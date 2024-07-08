@@ -2,8 +2,9 @@ This page is a record of all the transactions that have taken place in the OpenS
 
 You can learn more about the cash bounties by reading the [Contributor Incentives](https://github.com/Zaczero/openstreetmap-ng/wiki/Contributor-Incentives).
 
-**Total balance is $90**
+**Total balance is $70**
 
+- [ ] 2024-07-08 — [tomekrzymyszkiewicz](https://github.com/tomekrzymyszkiewicz) assigned $20 for [#61]
 - [ ] 2024-07-01 — [tomekrzymyszkiewicz](https://github.com/tomekrzymyszkiewicz) assigned $10 for [#68](https://github.com/Zaczero/openstreetmap-ng/issues/68)
 - [ ] 2024-06-30 — [goteusz-maszyk](https://github.com/goteusz-maszyk) assigned $10 for [#69](https://github.com/Zaczero/openstreetmap-ng/issues/69)
 - [ ] 2024-06-29 — [kkalata](https://github.com/kkalata) assigned $10 for [#11](https://github.com/Zaczero/openstreetmap-ng/issues/11)
