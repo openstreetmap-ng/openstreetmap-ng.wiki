@@ -1,21 +1,22 @@
 This page is a record of all the transactions that have taken place in the OpenStreetMap-NG project.
 
-You can learn more about the cash bounties by reading the [Contributor Incentives](https://github.com/Zaczero/openstreetmap-ng/wiki/Contributor-Incentives).
+You can learn more about the cash bounties by reading the [Contributor Incentives](https://github.com/openstreetmap-ng/openstreetmap-ng/wiki/Contributor-Incentives).
 
 **Total balance is $70**
 
-- [ ] 2024-07-08 — [tomekrzymyszkiewicz](https://github.com/tomekrzymyszkiewicz) assigned $20 for [#61]
-- [ ] 2024-07-01 — [tomekrzymyszkiewicz](https://github.com/tomekrzymyszkiewicz) assigned $10 for [#68](https://github.com/Zaczero/openstreetmap-ng/issues/68)
-- [ ] 2024-06-30 — [goteusz-maszyk](https://github.com/goteusz-maszyk) assigned $10 for [#69](https://github.com/Zaczero/openstreetmap-ng/issues/69)
-- [ ] 2024-06-29 — [kkalata](https://github.com/kkalata) assigned $10 for [#11](https://github.com/Zaczero/openstreetmap-ng/issues/11)
-- [ ] 2024-06-28 — [tomekrzymyszkiewicz](https://github.com/tomekrzymyszkiewicz) assigned $5 for [#63](https://github.com/Zaczero/openstreetmap-ng/issues/63)
-- [ ] 2024-06-28 — [docentYT](https://github.com/docentYT) assigned $10 for [#63](https://github.com/Zaczero/openstreetmap-ng/issues/63)
-- [ ] 2024-06-28 — [docentYT](https://github.com/docentYT) assigned $5 for [#67](https://github.com/Zaczero/openstreetmap-ng/issues/67)
-- [ ] 2024-06-22 — [docentYT](https://github.com/docentYT) assigned $20 for [#5](https://github.com/Zaczero/openstreetmap-ng/issues/5)
-- [ ] 2024-06-21 — [KonradowyPL](https://github.com/KonradowyPL) assigned $10 for [#52](https://github.com/Zaczero/openstreetmap-ng/issues/52)
-- [ ] 2024-06-20 — [docentYT](https://github.com/docentYT) assigned $10 for [#51](https://github.com/Zaczero/openstreetmap-ng/issues/51)
-- [ ] 2024-06-19 — [tomekrzymyszkiewicz](https://github.com/tomekrzymyszkiewicz) assigned $10 for [#41](https://github.com/Zaczero/openstreetmap-ng/issues/41)
-- [ ] 2024-06-15 — [starsep](https://github.com/starsep) assigned $10 for [#10](https://github.com/Zaczero/openstreetmap-ng/issues/10)
+- [ ] 2024-07-10 — [starsep](https://github.com/starsep) assigned $10 for [#82](https://github.com/openstreetmap-ng/openstreetmap-ng/issues/82)
+- [ ] 2024-07-08 — [tomekrzymyszkiewicz](https://github.com/tomekrzymyszkiewicz) assigned $20 for [#61](https://github.com/openstreetmap-ng/openstreetmap-ng/issues/61)
+- [ ] 2024-07-01 — [tomekrzymyszkiewicz](https://github.com/tomekrzymyszkiewicz) assigned $10 for [#68](https://github.com/openstreetmap-ng/openstreetmap-ng/issues/68)
+- [ ] 2024-06-30 — [goteusz-maszyk](https://github.com/goteusz-maszyk) assigned $10 for [#69](https://github.com/openstreetmap-ng/openstreetmap-ng/issues/69)
+- [ ] 2024-06-29 — [kkalata](https://github.com/kkalata) assigned $10 for [#11](https://github.com/openstreetmap-ng/openstreetmap-ng/issues/11)
+- [ ] 2024-06-28 — [tomekrzymyszkiewicz](https://github.com/tomekrzymyszkiewicz) assigned $5 for [#63](https://github.com/openstreetmap-ng/openstreetmap-ng/issues/63)
+- [ ] 2024-06-28 — [docentYT](https://github.com/docentYT) assigned $10 for [#63](https://github.com/openstreetmap-ng/openstreetmap-ng/issues/63)
+- [ ] 2024-06-28 — [docentYT](https://github.com/docentYT) assigned $5 for [#67](https://github.com/openstreetmap-ng/openstreetmap-ng/issues/67)
+- [ ] 2024-06-22 — [docentYT](https://github.com/docentYT) assigned $20 for [#5](https://github.com/openstreetmap-ng/openstreetmap-ng/issues/5)
+- [ ] 2024-06-21 — [KonradowyPL](https://github.com/KonradowyPL) assigned $10 for [#52](https://github.com/openstreetmap-ng/openstreetmap-ng/issues/52)
+- [ ] 2024-06-20 — [docentYT](https://github.com/docentYT) assigned $10 for [#51](https://github.com/openstreetmap-ng/openstreetmap-ng/issues/51)
+- [ ] 2024-06-19 — [tomekrzymyszkiewicz](https://github.com/tomekrzymyszkiewicz) assigned $10 for [#41](https://github.com/openstreetmap-ng/openstreetmap-ng/issues/41)
+- [ ] 2024-06-15 — [starsep](https://github.com/starsep) assigned $10 for [#10](https://github.com/openstreetmap-ng/openstreetmap-ng/issues/10)
 - 2024-06-05 — [Zaczero](https://github.com/Zaczero) added $200
 
 ### Legend
