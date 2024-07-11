@@ -2,7 +2,7 @@ This page is a record of all the transactions that have taken place in the OpenS
 
 You can learn more about the cash bounties by reading the [Contributor Incentives](https://github.com/openstreetmap-ng/openstreetmap-ng/wiki/Contributor-Incentives).
 
-**Total balance is $60**
+**Total balance is $25**
 
 - [ ] 2024-07-11 — [starsep](https://github.com/starsep) assigned $10 for [#64](https://github.com/openstreetmap-ng/openstreetmap-ng/issues/64)
 - [ ] 2024-07-11 — [starsep](https://github.com/starsep) assigned $25 for [#81](https://github.com/openstreetmap-ng/openstreetmap-ng/issues/81)
