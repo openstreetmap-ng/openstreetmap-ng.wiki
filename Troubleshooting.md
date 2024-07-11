@@ -7,11 +7,6 @@ This shell provides you access to necessary commands and packages for the projec
 
 How-to: [Starting the Development Environment](https://github.com/Zaczero/openstreetmap-ng/wiki/Contributing:-Getting-Started#2-starting-the-development-environment)
 
-## "No such file or directory"
-
-This often means you're in the wrong folder.
-Make sure you're in the main project folder (the one with the `shell.nix` file) before running any commands.
-
 ## "No such file or directory" + uvloop, during application startup
 
 If you see this error when starting the application and you're in the main folder, it might mean some helper services aren't running yet.
