@@ -26,7 +26,7 @@ charm .
 ```
 
 > [!TIP]
-> You can automate the `nix-shell` step, by installing an optional [direnv](https://direnv.net) program. We already provide a `.envrc` configuration file that will automatically enter the development shell when you navigate the project directory.
+> You can automate and speed up the `nix-shell` step, by installing an optional [direnv](https://direnv.net) program. We already provide a `.envrc` configuration file that will automatically enter the development shell when you navigate the project directory.
 
 ## 3. Starting the Services
 
