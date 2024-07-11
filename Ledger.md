@@ -4,6 +4,7 @@ You can learn more about the cash bounties by reading the [Contributor Incentive
 
 **Total balance is $60**
 
+- [ ] 2024-07-11 — [starsep](https://github.com/starsep) assigned $25 for [#81](https://github.com/openstreetmap-ng/openstreetmap-ng/issues/81)
 - [ ] 2024-07-10 — [starsep](https://github.com/starsep) assigned $10 for [#82](https://github.com/openstreetmap-ng/openstreetmap-ng/issues/82)
 - [ ] 2024-07-08 — [tomekrzymyszkiewicz](https://github.com/tomekrzymyszkiewicz) assigned $20 for [#61](https://github.com/openstreetmap-ng/openstreetmap-ng/issues/61)
 - [ ] 2024-07-01 — [tomekrzymyszkiewicz](https://github.com/tomekrzymyszkiewicz) assigned $10 for [#68](https://github.com/openstreetmap-ng/openstreetmap-ng/issues/68)
