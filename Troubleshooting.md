@@ -20,6 +20,10 @@ How-to: [Starting the Services](https://github.com/Zaczero/openstreetmap-ng/wiki
 There might be a compilation error in the JavaScript code.
 Check the `data/supervisor/watch-js.log` file or run the `dev-logs-watch-js` command for details.
 
+## Can't commit changes
+
+We use [pre-commit](https://pre-commit.com/) to ensure proper formatting of code whenever committing a change. Pre-commit only considers files that have been staged. Whenever an automatic code fix is applied, it will be stored in unstaged changes, meaning that it won't be included by default in the commit. You need to stage the fixes so they become a part of the commit.
+
 ## VSCode on Windows (WSL): no such file or directory, command not found
 
 This error occurs when VSCode runs in the Windows space instead of the WSL space.
