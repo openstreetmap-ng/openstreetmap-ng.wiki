@@ -2,6 +2,7 @@ This page is a record of all the transactions that have taken place in the OpenS
 
 You can learn more about the cash bounties by reading the [Contributor Incentives](https://github.com/openstreetmap-ng/openstreetmap-ng/wiki/Contributor-Incentives).
 
+- [ ] 2024-07-26 — [KonradowyPL](https://github.com/KonradowyPL) assigned $5 for [#96](https://github.com/openstreetmap-ng/openstreetmap-ng/issues/96)
 - 2024-07-25 — [Zaczero](https://github.com/Zaczero) pledged $200
 - [ ] 2024-07-25 — [KonradowyPL](https://github.com/KonradowyPL) assigned $20 for [#47](https://github.com/openstreetmap-ng/openstreetmap-ng/issues/47)
 - [ ] 2024-07-25 — [tomekrzymyszkiewicz](https://github.com/tomekrzymyszkiewicz) assigned $20 for [#47](https://github.com/openstreetmap-ng/openstreetmap-ng/issues/47)
