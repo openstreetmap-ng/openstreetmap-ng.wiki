@@ -10,7 +10,7 @@ When the project's helper services are running (using `dev-start`), any changes 
 
 ### Python and Jinja Templates
 
-When running a server with the `run` command, it will auto-reload whenever changes to locale files are detected. Otherwise, you'll need to reload the web server manually because the [gettext](https://docs.python.org/3/library/gettext.html) module caches translation files internally.
+When running a server with the `run` command, it will auto-reload whenever locale files are changed. Otherwise, you'll need to reload the web server manually because the [gettext](https://docs.python.org/3/library/gettext.html) module caches translation files internally.
 
 ### JavaScript
 
