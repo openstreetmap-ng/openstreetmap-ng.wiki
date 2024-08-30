@@ -29,7 +29,7 @@ You can learn more about the cash bounties by reading the [Contributor Incentive
 - [ ] 2024-06-15 — [starsep](https://github.com/starsep) assigned $10 for [#10](https://github.com/openstreetmap-ng/openstreetmap-ng/issues/10)
 - 2024-06-05 — [Zaczero](https://github.com/Zaczero) pledged $200
 
-Final balance is $115.
+Final balance is $85.
 
 ### Legend
 
