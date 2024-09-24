@@ -2,11 +2,11 @@ Here's a quick guide on how to update, install, and remove different types of pa
 
 ## Python
 
-We use the [Poetry](https://python-poetry.org/) dependency manager for Python packages. You can manage them using the following commands:
+We use the [uv](https://docs.astral.sh/uv/) dependency manager for Python packages. You can manage them using the following commands:
 
-- **Update:** `poetry update` *([docs](https://python-poetry.org/docs/cli/#update))*
-- **Install:** `poetry add <name>` *([docs](https://python-poetry.org/docs/cli/#add))*
-- **Uninstall:** `poetry remove <name>` *([docs](https://python-poetry.org/docs/cli/#remove))*
+- **Update:** `uv sync -U` *([docs](https://docs.astral.sh/uv/reference/cli/#uv-sync))*
+- **Install:** `uv add <name>` *([docs](https://docs.astral.sh/uv/reference/cli/#uv-add))*
+- **Uninstall:** `uv remove <name>` *([docs](https://docs.astral.sh/uv/reference/cli/#uv-remove))*
 
 ## JavaScript
 
