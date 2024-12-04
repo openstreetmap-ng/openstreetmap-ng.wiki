@@ -43,9 +43,10 @@ Here is a list of running services with short descriptions:
 - **postgres**: The primary database service
 - **valkey**: An in-memory cache, an open-source fork of redis
 - **mailpit**: Local email testing tool, calculates HTML compatibility and spam scores
-- **watch-js**: Automatically recompile JavaScript files on change
-- **watch-locale**: Automatically recompile translation files on change
-- **watch-sass**: Automatically recompile SCSS stylesheet files on change
+- **watch-js**: Compile TypeScript files on change
+- **watch-locale**: Compile translation files on change
+- **watch-proto**: Compile Protobuf files on change
+- **watch-sass**: Compile SCSS stylesheet files on change
 
 > [!TIP]
 > All custom scripts are defined in the `shell.nix` file. Other useful scripts include `dev-stop` to stop the services, and `dev-clean` to clean services data files.
@@ -56,7 +57,7 @@ It's time to see OpenStreetMap-NG running!
 From your terminal (while still in the development shell), run this simple command to launch the application:
 
 ```sh
-run  # alias for uvicorn app.main:main --reload
+run  # alias for uvicorn app.main:main --reload (...)
 ```
 
 You'll know it's working when you see an output in your terminal like:
@@ -124,6 +125,7 @@ It's now a good time to familiarize yourself with the project structure. Here is
 - **app/middleware**: HTTP request middlewares
 - **app/models**: Models
 - **app/models/db**: Database models
+- **app/models/proto**: Protobuf models
 - **app/services**: Database business logic
 - **app/static**: Static web assets
 - **app/templates**: HTTP response templates
