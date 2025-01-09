@@ -2,6 +2,7 @@ This page is a record of all the transactions that have taken place in the OpenS
 
 You can learn more about the cash bounties by reading the [Contributor Incentives](https://github.com/openstreetmap-ng/openstreetmap-ng/wiki/Contributor-Incentives).
 
+- [ ] 2025-01-09 — [soniya-malviy](https://github.com/soniya-malviy) assigned $10 for [#145](https://github.com/openstreetmap-ng/openstreetmap-ng/issues/145)
 - [ ] 2024-11-27 — [Aury88](https://github.com/Aury88) assigned $5 for [#122](https://github.com/openstreetmap-ng/openstreetmap-ng/issues/122)
 - [ ] 2024-11-27 — [starsep](https://github.com/starsep) assigned $3 for [#122](https://github.com/openstreetmap-ng/openstreetmap-ng/issues/122)
 - [ ] 2024-11-27 — [goteusz-maszyk](https://github.com/goteusz-maszyk) assigned $20 for [#122](https://github.com/openstreetmap-ng/openstreetmap-ng/issues/122)
@@ -41,7 +42,7 @@ You can learn more about the cash bounties by reading the [Contributor Incentive
 - [ ] 2024-06-15 — [starsep](https://github.com/starsep) assigned $10 for [#10](https://github.com/openstreetmap-ng/openstreetmap-ng/issues/10)
 - 2024-06-05 — [Zaczero](https://github.com/Zaczero) pledged $200
 
-Final balance is $46.
+Final balance is $36.
 
 ### Legend
 
