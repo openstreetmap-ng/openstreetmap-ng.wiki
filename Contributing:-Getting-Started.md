@@ -109,7 +109,7 @@ There are several datasets available with different requirements. Check out the 
 Download results are cached locally in the `data/preload` directory. Subsequent preloads will be able to reuse the cache, making them faster. The downloader auto-updates, so it will automatically download new files when they're available.
 
 > [!IMPORTANT]  
-> When using preloaded data, some features (e.g., search) might crash if you go outside the data bounds — that's OK.
+> When using preloaded data, some features (e.g., search) might crash if you go outside the available data bounds — that's OK.
 
 ## 7. Project Structure
 
