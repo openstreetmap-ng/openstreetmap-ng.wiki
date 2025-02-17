@@ -104,7 +104,7 @@ There are several datasets available with different requirements. Check out the 
 
 | Name | Area | Download Size | Disk Usage | Total Time |
 | --- | --- | --- | --- | --- |
-| mazowieckie | [Masovian Voivodeship](https://wikipedia.org/wiki/Masovian_Voivodeship) | 1 GB | 60 GB | 15-30 minutes |
+| mazowieckie | [Masovian Voivodeship](https://wikipedia.org/wiki/Masovian_Voivodeship) | 1.6 GB | 60 GB | 15-30 minutes |
 
 Download results are cached locally in the `data/preload` directory. Subsequent preloads will be able to reuse the cache, making them faster. The downloader auto-updates, so it will automatically download new files when they're available.
 
