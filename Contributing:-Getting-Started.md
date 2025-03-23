@@ -116,12 +116,12 @@ Download results are cached locally in the `data/preload` directory. Subsequent 
 It's now a good time to familiarize yourself with the project structure. Here is what you should know:
 
 - **app**: Application code
-- **app/alembic**: Database migrations — *we use [alembic](https://alembic.sqlalchemy.org)*
 - **app/controllers**: HTTP request handlers
 - **app/exceptions**: Exception helpers
 - **app/format**: API formatting helpers
 - **app/lib**: General-purpose classes and methods
 - **app/middleware**: HTTP request middlewares
+- **app/migrations**: Database migrations
 - **app/models**: Models
 - **app/models/db**: Database models
 - **app/models/proto**: Protobuf models
