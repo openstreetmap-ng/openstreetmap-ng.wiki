@@ -41,7 +41,6 @@ dev-start
 Here is a list of running services with short descriptions:
 
 - **postgres**: The primary database service
-- **valkey**: An in-memory cache, an open-source fork of redis
 - **mailpit**: Local email testing tool, calculates HTML compatibility and spam scores
 - **watch-js**: Compile TypeScript files on change
 - **watch-locale**: Compile translation files on change
