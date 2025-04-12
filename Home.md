@@ -1,1 +1,1 @@
-👷 To get started contributing, see the [Contributing Guide](https://github.com/Zaczero/openstreetmap-ng/wiki/Contributing:-Getting-Started).
+👷 To get started contributing, see the [Contributing Guide](https://github.com/openstreetmap-ng/openstreetmap-ng/wiki/Contributing:-Getting-Started).

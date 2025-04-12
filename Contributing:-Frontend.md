@@ -1,8 +1,8 @@
-**📚 This is the continuation of the [Getting Started](https://github.com/Zaczero/openstreetmap-ng/wiki/Contributing:-Getting-Started) guide.**
+**📚 This is the continuation of the [Getting Started](https://github.com/openstreetmap-ng/openstreetmap-ng/wiki/Contributing:-Getting-Started) guide.**
 
-## Templates
+## Templates (HTML)
 
-Template files are stored in the app/templates directory. These templates outline the HTML structure for web pages and are typically served by the application's controllers. Additionally, they render content for RSS feeds and email notifications. Templates support live-reloading, allowing you to see changes in real-time without restarting the web server.
+Jinja template files are stored in the app/views directory. These templates outline the HTML structure for web pages and are typically served by the application's controllers. Additionally, they render content for RSS feeds and email notifications. Templates support live-reloading, allowing you to see changes in real-time without restarting the web server.
 
 ## Translations
 
@@ -14,8 +14,8 @@ Adding icons to the application is simple. Visit the [Bootstrap Icons](https://i
 
 ## Stylesheets
 
-We use [SCSS](https://sass-lang.com/) for writing stylesheets. SCSS extends CSS by allowing the use of variables, mixins, and nesting, making it more powerful and flexible. If you're familiar with CSS, you will easily understand SCSS. To make changes, edit the files in the app/static/scss directory. If the development services are running, these changes will be automatically recompiled into CSS in the app/static/css directory. [Autoprefixer](https://github.com/postcss/autoprefixer) handles adding vendor-specific prefixes to the generated CSS. Remember, you might need to force-reload the page in your browser to see the changes (<kbd>CTRL+F5</kbd> or <kbd>CTRL+SHIFT+R</kbd>).
+We use [SCSS](https://sass-lang.com/) for writing stylesheets. SCSS extends CSS by allowing the use of variables, mixins, and nesting, making it more powerful and flexible. If you're familiar with CSS, you will easily understand SCSS. To make changes, edit the files in the app/views directory. If the development services are running, these changes will be automatically recompiled into CSS in the app/static/css directory. [Autoprefixer](https://github.com/postcss/autoprefixer) handles adding vendor-specific prefixes to the generated CSS.
 
-## JavaScript
+## Scripts
 
-The JavaScript code is located in the app/static/js directory. This project uses plain modern JavaScript without any frameworks. You don't need to be concerned about compatibility with older browsers, as we use [Babel](https://babeljs.io/) to transpile and polyfill the bundled JavaScript code automatically. Whenever you modify the JavaScript files, the watch-js service will recompile and bundle them automatically. You may need to force-reload the page in your browser to see the updates (<kbd>CTRL+F5</kbd> or <kbd>CTRL+SHIFT+R</kbd>).
+The TypeScript code is located in the app/views directory. This project uses vanilla TS without any frameworks. You don't need to be concerned about compatibility with older browsers, as we use [Babel](https://babeljs.io/) to transpile and polyfill the bundled JavaScript code automatically. Whenever you modify the script files, the watch-js service will recompile and bundle them automatically.

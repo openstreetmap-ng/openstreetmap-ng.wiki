@@ -42,10 +42,10 @@ Here is a list of running services with short descriptions:
 
 - **postgres**: The primary database service
 - **mailpit**: Local email testing tool, calculates HTML compatibility and spam scores
+- **watch-css**: Compile SCSS stylesheet files on change
 - **watch-js**: Compile TypeScript files on change
 - **watch-locale**: Compile translation files on change
 - **watch-proto**: Compile Protobuf files on change
-- **watch-sass**: Compile SCSS stylesheet files on change
 
 > [!TIP]
 > All custom scripts are defined in the `shell.nix` file. Other useful scripts include `dev-stop` to stop the services, and `dev-clean` to clean services data files.
@@ -77,7 +77,7 @@ Now head over to your browser and check out your local OpenStreetMap-NG website 
 When you're finished exploring, simply press <kbd>CTRL+C</kbd> in your terminal to stop the application.
 
 > [!TIP]
-> Something not working? Check out our [troubleshooting](https://github.com/Zaczero/openstreetmap-ng/wiki/Troubleshooting) guide.
+> Something not working? Check out our [troubleshooting](https://github.com/openstreetmap-ng/openstreetmap-ng/wiki/Troubleshooting) guide.
 
 ## 5. Accessing the Mailbox
 
@@ -107,7 +107,7 @@ There are several datasets available with different requirements. Check out the 
 
 Download results are cached locally in the `data/preload` directory. Subsequent preloads will be able to reuse the cache, making them faster. The downloader auto-updates, so it will automatically download new files when they're available.
 
-> [!IMPORTANT]  
+> [!IMPORTANT]
 > When using preloaded data, some features (e.g., search) might crash if you go outside the available data bounds — that's OK.
 
 ## 7. Project Structure
@@ -126,9 +126,9 @@ It's now a good time to familiarize yourself with the project structure. Here is
 - **app/models/proto**: Protobuf models
 - **app/services**: Database business logic
 - **app/static**: Static web assets
-- **app/templates**: HTTP response templates
 - **app/queries**: Database read-only queries
 - **app/validators**: Untrusted user input parsers
+- **app/views**: HTTP templates, scripts, and stylesheets
 - **config**: Configuration files
 - **data**: Services data files
 - **scripts**: Python scripts (used in `shell.nix`)
@@ -138,9 +138,9 @@ It's now a good time to familiarize yourself with the project structure. Here is
 
 The frontend and backend guides have been split into dedicated wiki pages.
 
-- [Contributing: Frontend](https://github.com/Zaczero/openstreetmap-ng/wiki/Contributing:-Frontend)
+- [Contributing: Frontend](https://github.com/openstreetmap-ng/openstreetmap-ng/wiki/Contributing:-Frontend)
 - Contributing: Backend -- TODO
 
 We also recommend exploring the editor-specific guides:
 
-- [VSCode Recommendations](https://github.com/Zaczero/openstreetmap-ng/wiki/VSCode-Recommendations)
+- [VSCode Recommendations](https://github.com/openstreetmap-ng/openstreetmap-ng/wiki/VSCode-Recommendations)

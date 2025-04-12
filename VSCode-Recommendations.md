@@ -1,18 +1,18 @@
 In this guide, we present the recommended [Visual Studio Code](https://code.visualstudio.com) configuration when working on the OpenStreetMap-NG project.
 
-**TL;DR** We recommend installing all workspace-recommended extensions. These are defined in the [.vscode/extensions.json](https://github.com/Zaczero/openstreetmap-ng/blob/main/.vscode/extensions.json) file and will appear in the recommended extensions tab. Below is a summary of their functionalities.
+**TL;DR** We recommend installing all workspace-recommended extensions. These are defined in the [.vscode/extensions.json](https://github.com/openstreetmap-ng/openstreetmap-ng/blob/main/.vscode/extensions.json) file and will appear in the recommended extensions tab. Below is a summary of their functionalities.
 
 ![image](https://github.com/openstreetmap-ng/openstreetmap-ng/assets/10835147/cf5f379f-6d91-4538-a726-27849ca869e8)
 
 ## Biome
 
-<img src=https://github.com/openstreetmap-ng/openstreetmap-ng/assets/10835147/c2b5502b-0bd5-4691-83fe-cbbd474bf960 width=500px>
+<img src=<https://github.com/openstreetmap-ng/openstreetmap-ng/assets/10835147/c2b5502b-0bd5-4691-83fe-cbbd474bf960> width=500px>
 
 We use [Biome](https://biomejs.dev) for formatting, linting, bundling, and testing our JavaScript code. Installing their official Biome extension enables proper integration with VSCode.
 
 ## Coverage Gutters
 
-<img src=https://github.com/openstreetmap-ng/openstreetmap-ng/assets/10835147/d8879c22-bafc-4d79-8935-5456f5ea8774 width=500px>
+<img src=<https://github.com/openstreetmap-ng/openstreetmap-ng/assets/10835147/d8879c22-bafc-4d79-8935-5456f5ea8774> width=500px>
 
 This extension is extremely useful for writing tests. When tests are run, either directly in VSCode or via the `run-tests` command, the coverage report will be displayed in the editor:
 
@@ -24,24 +24,24 @@ You can easily toggle this feature on and off using the control at the bottom of
 
 ## Nix IDE
 
-<img src=https://github.com/openstreetmap-ng/openstreetmap-ng/assets/10835147/47d25b5d-6f95-4cc4-826b-392af3a0aed4 width=500px>
+<img src=<https://github.com/openstreetmap-ng/openstreetmap-ng/assets/10835147/47d25b5d-6f95-4cc4-826b-392af3a0aed4> width=500px>
 
 The Nix IDE extension adds support for the Nix language in VSCode. Installing it enables proper syntax highlighting and code completion for Nix files, along with linting and formatting support.
 
 ## Prettier
 
-<img src=https://github.com/openstreetmap-ng/openstreetmap-ng/assets/10835147/1cfe881e-fe51-4548-9f81-77870e8dd7af width=500px>
+<img src=<https://github.com/openstreetmap-ng/openstreetmap-ng/assets/10835147/1cfe881e-fe51-4548-9f81-77870e8dd7af> width=500px>
 
 We use [Prettier](https://prettier.io) for formatting SCSS files. With this extension, you can format documents directly in VSCode using the same tooling.
 
 ## Ruff
 
-<img src=https://github.com/openstreetmap-ng/openstreetmap-ng/assets/10835147/4b595aba-e82b-47f1-ba4f-eee563e65b0d width=500px>
+<img src=<https://github.com/openstreetmap-ng/openstreetmap-ng/assets/10835147/4b595aba-e82b-47f1-ba4f-eee563e65b0d> width=500px>
 
 [Ruff](https://docs.astral.sh/ruff/) is a fast Python linter and code formatter. This extension integrates Ruff directly with VSCode, helping you maintain clean and consistent Python code.
 
 ## vscode-proto3
 
-<img src=https://github.com/user-attachments/assets/112341d1-55e7-40d8-a9d8-61053e05c07f width=500px>
+<img src=<https://github.com/user-attachments/assets/112341d1-55e7-40d8-a9d8-61053e05c07f> width=500px>
 
 This extension adds [protobuf](https://protobuf.dev/programming-guides/proto3/) support to VSCode. It makes working on the .proto files much more pleasant.
