@@ -2,6 +2,8 @@ This page is a record of all the transactions that have taken place in the OpenS
 
 You can learn more about the cash bounties by reading the [Contributor Incentives](https://github.com/openstreetmap-ng/openstreetmap-ng/wiki/Contributor-Incentives).
 
+- [ ] 2024-07-09 — [deevroman](https://github.com/deevroman) assigned $5 for [#168](https://github.com/openstreetmap-ng/openstreetmap-ng/issues/168)
+- [ ] 2024-07-09 — [kkalata](https://github.com/kkalata) assigned $5 for [#168](https://github.com/openstreetmap-ng/openstreetmap-ng/issues/168)
 - [ ] 2024-04-07 — [deevroman](https://github.com/deevroman) assigned $3 for troubleshooting help
 - [ ] 2024-03-27 — [docentYT](https://github.com/docentYT) assigned $20 for [#154](https://github.com/openstreetmap-ng/openstreetmap-ng/issues/154)
 - [ ] 2025-02-08 — [goteusz-maszyk](https://github.com/goteusz-maszyk) assigned $10 for [#156](https://github.com/openstreetmap-ng/openstreetmap-ng/issues/156)
