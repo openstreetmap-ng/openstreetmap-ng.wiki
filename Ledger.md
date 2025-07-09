@@ -23,7 +23,6 @@ You can learn more about the cash bounties by reading the [Contributor Incentive
 - [ ] 2024-10-04 — [starsep](https://github.com/starsep) assigned $3 for [#16](https://github.com/openstreetmap-ng/openstreetmap-ng/issues/16)
 - [ ] 2024-10-04 — [Dimitar5555](https://github.com/Dimitar5555) assigned $3 for [#16](https://github.com/openstreetmap-ng/openstreetmap-ng/issues/16)
 - [ ] 2024-09-24 — [KonradowyPL](https://github.com/KonradowyPL) assigned $5 for [#121](https://github.com/openstreetmap-ng/openstreetmap-ng/issues/121)
-- 2024-08-31 — [Aury88](https://github.com/Aury88) pledged $30
 - [x] 2024-08-30 — [Aury88](https://github.com/Aury88) assigned $30 for [#58](https://github.com/openstreetmap-ng/openstreetmap-ng/issues/58)
 - [ ] 2024-08-15 — [KonradowyPL](https://github.com/KonradowyPL) assigned $20 for [#27](https://github.com/openstreetmap-ng/openstreetmap-ng/issues/27)
 - [x] 2024-08-09 — [kkalata](https://github.com/kkalata) assigned $20 for [#43](https://github.com/openstreetmap-ng/openstreetmap-ng/issues/43)
@@ -31,7 +30,6 @@ You can learn more about the cash bounties by reading the [Contributor Incentive
 - [x] 2024-08-02 — [kkalata](https://github.com/kkalata) assigned $10 for [#102](https://github.com/openstreetmap-ng/openstreetmap-ng/issues/102)
 - [x] 2024-07-30 — [kkalata](https://github.com/kkalata) assigned $10 for [#93](https://github.com/openstreetmap-ng/openstreetmap-ng/issues/93)
 - [ ] 2024-07-26 — [KonradowyPL](https://github.com/KonradowyPL) assigned $5 for [#96](https://github.com/openstreetmap-ng/openstreetmap-ng/issues/96)
-- 2024-07-25 — [Zaczero](https://github.com/Zaczero) pledged $200
 - [ ] 2024-07-25 — [KonradowyPL](https://github.com/KonradowyPL) assigned $20 for [#47](https://github.com/openstreetmap-ng/openstreetmap-ng/issues/47)
 - [x] 2024-07-25 — [tomekrzymyszkiewicz](https://github.com/tomekrzymyszkiewicz) assigned $20 for [#47](https://github.com/openstreetmap-ng/openstreetmap-ng/issues/47)
 - [ ] 2024-07-11 — [starsep](https://github.com/starsep) assigned $10 for [#64](https://github.com/openstreetmap-ng/openstreetmap-ng/issues/64)
@@ -49,9 +47,6 @@ You can learn more about the cash bounties by reading the [Contributor Incentive
 - [ ] 2024-06-20 — [docentYT](https://github.com/docentYT) assigned $10 for [#51](https://github.com/openstreetmap-ng/openstreetmap-ng/issues/51)
 - [x] 2024-06-19 — [tomekrzymyszkiewicz](https://github.com/tomekrzymyszkiewicz) assigned $10 for [#41](https://github.com/openstreetmap-ng/openstreetmap-ng/issues/41)
 - [ ] 2024-06-15 — [starsep](https://github.com/starsep) assigned $10 for [#10](https://github.com/openstreetmap-ng/openstreetmap-ng/issues/10)
-- 2024-06-05 — [Zaczero](https://github.com/Zaczero) pledged $200
-
-Final balance is $23.
 
 ### Legend
 
