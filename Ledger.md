@@ -2,6 +2,10 @@ This page is a record of all the transactions that have taken place in the OpenS
 
 You can learn more about the cash bounties by reading the [Contributor Incentives](https://github.com/openstreetmap-ng/openstreetmap-ng/wiki/Contributor-Incentives).
 
+- [ ] 2024-08-18 — ghost_07 assigned $5 for testing (8/100)
+- [ ] 2024-08-18 — Tjuro assigned $5 for testing (7/100)
+- [ ] 2024-08-18 — bryceco assigned $5 for testing (6/100)
+- [ ] 2024-08-18 — Richard assigned $5 for testing (5/100)
 - [ ] 2024-07-30 — [git-tgo](https://github.com/git-tgo) assigned $5 for testing (4/100)
 - [ ] 2024-07-11 — infeeeee assigned $5 for testing (3/100)
 - [ ] 2024-07-11 — [kkalata](https://github.com/kkalata) assigned $5 for testing (2/100)
