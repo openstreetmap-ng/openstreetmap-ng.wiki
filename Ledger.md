@@ -2,6 +2,7 @@ This page is a record of all the transactions that have taken place in the OpenS
 
 You can learn more about the cash bounties by reading the [Contributor Incentives](https://github.com/openstreetmap-ng/openstreetmap-ng/wiki/Contributor-Incentives).
 
+- [ ] 2024-09-12 — [sumrender](https://github.com/sumrender) assigned $10 for [#175](https://github.com/openstreetmap-ng/openstreetmap-ng/issues/175)
 - [ ] 2024-09-11 — [LongNamedLoser](https://github.com/LongNamedLoser) assigned $5 for testing (10/100)
 - [ ] 2024-08-21 — [maxwellward](https://github.com/maxwellward) assigned $5 for testing (9/100)
 - [ ] 2024-08-18 — ghost_07 assigned $5 for testing (8/100)
